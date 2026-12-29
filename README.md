@@ -2,7 +2,7 @@
 
 # Justin Rosengart
 
-**Fullstack Software Engineer** @ Deutsche Telekom IT · NRW, Germany
+**Fullstack Software Engineer** @ Deutsche Telekom IT GmbH · NRW, Germany
 
 <br />
 
