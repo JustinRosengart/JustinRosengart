@@ -44,6 +44,6 @@ I'm a fullstack software engineer at **Deutsche Telekom IT GmbH** in Germany. My
 ## What I build with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,py,gitlab,docker,linux,git,postgres,ts,react,astro,tailwind,flutter,dart,supabase,sqlite&theme=dark&perline=8" />
-  <img src="https://skillicons.dev/icons?i=java,spring,py,gitlab,docker,linux,git,postgres,ts,react,astro,tailwind,flutter,dart,supabase,sqlite&theme=light&perline=8" alt="Java, Spring Boot, Python, GitLab CI/CD, Docker, Linux, Git, PostgreSQL, TypeScript, React, Astro, Tailwind CSS, Flutter, Dart, Supabase, SQLite" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cgitlab%2Cdocker%2Clinux%2Cgit%2Cpostgres%2Cts%2Creact%2Castro%2Ctailwind%2Cflutter%2Cdart%2Csupabase%2Csqlite&theme=dark&perline=8" />
+  <img src="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Cgitlab%2Cdocker%2Clinux%2Cgit%2Cpostgres%2Cts%2Creact%2Castro%2Ctailwind%2Cflutter%2Cdart%2Csupabase%2Csqlite&theme=light&perline=8" alt="Java, Spring Boot, Python, GitLab CI/CD, Docker, Linux, Git, PostgreSQL, TypeScript, React, Astro, Tailwind CSS, Flutter, Dart, Supabase, SQLite" />
 </picture>
