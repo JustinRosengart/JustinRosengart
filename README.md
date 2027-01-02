@@ -12,7 +12,7 @@ I clear my head outside in the fresh air.
 
 ## About
 
-I'm a fullstack software engineer at **Deutsche Telekom IT GmbH** in Germany. My team builds the core services Telekom field technicians rely on every day.
+I'm a fullstack software engineer at **Deutsche Telekom AG** in Germany. My team builds the core services Telekom field technicians rely on every day.
 
 - **At work:** backend microservices with Java 21 and Spring Boot, older Java 8 systems, GitLab CI/CD, deployments and monitoring.
 - **On my own time:** frontend and mobile projects with TypeScript, React and Flutter, so I stay sharp across the full stack.
